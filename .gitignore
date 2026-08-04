@@ -1,0 +1,35 @@
+# Local dependencies and Cloudflare state
+node_modules/
+.wrangler/
+worker-configuration.d.ts
+
+# Build outputs
+client/target/
+client/dist/
+linux-dist/
+vendor/**/build/
+vendor/duckstation-netplay/bin/
+
+# Proprietary game/BIOS payloads and packaged applications
+assets/
+*.bin
+*.cue
+*.iso
+*.sav
+*.exe
+*.dll
+*.AppImage
+
+# Downloaded SDK/toolchain material not modified by this project
+vendor/mips-toolchain.zip
+vendor/mips-toolchain/
+vendor/psx-modding-toolchain/
+vendor/duckstation-netplay/dep/msvc/qt/
+
+# Local metadata, caches, and logs
+vendor/**/.git/
+vendor/**/.git
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

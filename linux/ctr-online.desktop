@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CTR Online
+Comment=Crash Team Racing online listo para jugar
+Exec=CTR-Online
+Icon=ctr-online
+Categories=Game;
+Terminal=false

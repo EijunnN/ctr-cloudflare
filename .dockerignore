@@ -1,0 +1,10 @@
+client/target
+client/dist
+vendor/duckstation-netplay/.git
+vendor/duckstation-netplay/build
+vendor/duckstation-netplay/bin/x64/*.exe
+vendor/duckstation-netplay/bin/x64/*.dll
+vendor/duckstation-netplay/bin/x64/*.lib
+vendor/duckstation-netplay/bin/x64/*.exp
+vendor/duckstation-netplay/bin/x64/*.pdb
+vendor/duckstation-netplay/dep/msvc
