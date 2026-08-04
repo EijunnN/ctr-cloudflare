@@ -26,6 +26,21 @@ No está implementado todavía:
 - Espectadores, reconexión completa o migración del anfitrión.
 - Actualización automática de los ejecutables.
 
+## Colaborar usando un CTR.exe existente
+
+> [!IMPORTANT]
+> **Un fork del repositorio no es jugable por sí solo.** El repositorio no contiene juego, BIOS ni runtime compilado. Sin embargo, un colaborador que ya posea el `CTR.exe` autocontenido tiene esos componentes dentro del archivo y puede preparar su entorno local sin conseguirlos otra vez.
+
+Desde la raíz del repositorio:
+
+```powershell
+.\tools\setup-from-exe.ps1 -ExePath "C:\ruta\a\CTR.exe"
+```
+
+El script importa localmente juego, BIOS, configuración, DuckStation y dependencias hacia las rutas que utilizan los builds. Todo queda excluido mediante `.gitignore` y no debe subirse a GitHub.
+
+Consulta la [guía completa para colaboradores](docs/COLLABORATOR_SETUP.md) para instalar las herramientas, modificar cada componente y volver a generar el ejecutable.
+
 ## Uso para jugadores
 
 Todos los participantes deben utilizar una compilación compatible del proyecto. No se debe mezclar una versión antigua con una nueva.
@@ -85,6 +100,8 @@ client/                         Launcher nativo escrito en Rust
 src/                            Worker y Durable Object de Cloudflare
 test/                           Pruebas del protocolo y las salas
 linux/                          Dockerfile y scripts del AppImage
+tools/                          Importación local desde el ejecutable
+docs/                           Guías de desarrollo y colaboración
 vendor/duckstation-netplay/     DuckStation/GGPO modificado
 vendor/ctr-modsdk/              CTR-ModSDK y modificación de 60 FPS
 assets/                         Archivos locales del juego; ignorados por Git
